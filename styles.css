@@ -354,3 +354,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
   font-weight:800;
   letter-spacing:.01em;
 }
+
+/* KJV quotations woven into chapter paragraphs */
+.page-reader .scripture-quotation{
+  color:#70413f;
+  font-style:italic;
+  font-weight:500;
+  text-decoration-color:#c9a66f;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+}
+.page-reader .scripture-reference{
+  color:#743238;
+  font-weight:800;
+}
