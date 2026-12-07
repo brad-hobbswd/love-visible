@@ -262,3 +262,51 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
  .contents-feature,.contents-chapter{min-height:88px;padding:16px}
  .contents-feature-copy strong,.contents-chapter-copy strong{font-size:1.02rem}
 }
+
+/* Refined legal-page reading layout */
+.legal-page{
+  max-width:900px;
+  padding-top:54px;
+  padding-bottom:78px;
+}
+.legal-page .legal-updated{
+  display:block;
+  max-width:760px;
+  margin:0 auto 34px;
+  padding:12px 16px;
+  background:#f7f0e5;
+  border:1px solid #eadcc8;
+  border-left:3px solid #b9853d;
+  line-height:1.5;
+}
+.legal-page h2{
+  max-width:760px;
+  margin:2.15em auto .65em;
+  padding-bottom:10px;
+  border-bottom:1px solid #eadfce;
+  font-size:clamp(1.28rem,2.8vw,1.55rem);
+}
+.legal-page p{
+  max-width:760px;
+  margin-left:auto;
+  margin-right:auto;
+  line-height:1.85;
+}
+.legal-page a:not(.button){
+  text-decoration:underline;
+  text-decoration-color:#c49a5d;
+  text-underline-offset:3px;
+}
+.legal-page .reader-nav{
+  max-width:760px;
+  margin:48px auto 0;
+  padding-top:26px;
+  border-top:1px solid #eadfce;
+}
+@media(max-width:560px){
+  .legal-page{padding:36px 19px 52px}
+  .legal-page .legal-updated{margin-bottom:28px;padding:11px 13px}
+  .legal-page h2{margin-top:1.8em}
+  .legal-page .reader-nav{margin-top:36px}
+}
+
