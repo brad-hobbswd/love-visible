@@ -115,3 +115,13 @@ a:hover{color:var(--amber)}
 .page-reader .signature{margin-top:32px;color:#743238;font:italic 1.25rem var(--serif)}
 .page-reader .closing-line{font:italic 1.35rem var(--serif);color:#743238;text-align:center;margin:28px auto}
 @media(max-width:700px){.page-reader{padding:42px 20px 58px}.inside-cover{float:none;width:min(68%,260px);margin:0 auto 34px}.contents-grid{grid-template-columns:1fr}}
+
+/* Legal and site information pages */
+.legal-page h2{font:600 1.55rem/1.25 var(--serif);color:#74363a;margin:2.1em auto .65em;max-width:760px}
+.legal-page h2:first-of-type{margin-top:1.2em}
+.legal-page p{max-width:760px}
+.legal-page .legal-updated{font:700 .78rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#987044;border-bottom:1px solid #eadfce;padding-bottom:16px}
+.legal-links{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin:16px auto 0}
+.legal-links a{color:#76513d;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.legal-links a:hover{color:#9a4b43;text-decoration:underline}
+@media(max-width:520px){.legal-links{gap:9px 15px}.legal-links a{font-size:.68rem}}
