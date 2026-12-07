@@ -125,3 +125,81 @@ a:hover{color:var(--amber)}
 .legal-links a{color:#76513d;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
 .legal-links a:hover{color:#9a4b43;text-decoration:underline}
 @media(max-width:520px){.legal-links{gap:9px 15px}.legal-links a{font-size:.68rem}}
+
+/* Site-wide responsive and cross-device refinements */
+:root{color-scheme:light}
+html{width:100%;max-width:100%;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;max-width:100%;min-width:320px;overflow-x:clip}
+img,svg,video,iframe,canvas{max-width:100%}
+img{height:auto}
+a,button,input,textarea,select{-webkit-tap-highlight-color:transparent}
+a,button{touch-action:manipulation}
+button,.button{min-height:44px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b9853d;outline-offset:3px}
+.container,.nav-wrap,.reader,.page-reader,.hero-inner{width:100%;min-width:0}
+.nav-wrap{max-width:1180px}
+.nav-links{flex-wrap:wrap}
+.reader{overflow-wrap:anywhere}
+.reader p,.legal-page p{overflow-wrap:break-word}
+.chapter-card,.publication-sheet,.cover-frame{min-width:0}
+.chapter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.contents-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reader table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
+.reader pre,.reader code{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+.reader iframe{width:100%;border:0}
+@media(min-width:1200px){.site-banner{max-height:460px}.home-hero{min-height:460px}}
+@media(max-width:900px){
+ .nav-wrap{gap:14px}
+ .nav-links{gap:12px}
+ .nav-links a{font-size:.72rem}
+ .book-intro-grid{gap:42px}
+ .chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:800px){
+ .nav-wrap{position:relative}
+ .menu-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:46px;min-height:46px}
+ .nav-links{display:none;position:absolute;top:100%;left:0;right:0;z-index:30;max-height:calc(100vh - 76px);overflow-y:auto;background:#fffaf2;padding:14px 22px 22px;box-shadow:0 12px 22px rgba(48,35,31,.12);flex-direction:column;align-items:stretch;gap:0}
+ .nav-links.open{display:flex}
+ .nav-links a{display:block;padding:12px 4px;border-bottom:1px solid #eadfce;font-size:.8rem}
+ .book-intro-grid{grid-template-columns:minmax(0,1fr)}
+ .cover-frame{width:min(78%,340px)}
+ .chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .page-reader{padding-left:clamp(20px,5vw,42px);padding-right:clamp(20px,5vw,42px)}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ .nav-wrap{padding-left:16px;padding-right:16px}
+ .brand{font-size:.98rem;letter-spacing:.035em}
+ .brand span{font-size:.58rem;letter-spacing:.14em}
+ .site-banner{max-height:180px;object-fit:cover}
+ .home-hero{min-height:0}
+ .hero-inner{padding:52px 18px 58px}
+ .hero h1{font-size:clamp(2.35rem,11vw,3.25rem)}
+ .hero-subtitle{font-size:1.25rem}
+ .hero-actions{flex-direction:column;align-items:stretch;max-width:310px;margin:auto}
+ .section{padding:54px 18px}
+ .section h2{font-size:clamp(1.85rem,8vw,2.45rem)}
+ .chapter-grid,.contents-grid{grid-template-columns:minmax(0,1fr);gap:13px}
+ .chapter-card{padding:21px}
+ .reader-hero{padding:48px 18px}
+ .reader-hero h1{font-size:clamp(2rem,9vw,3rem);overflow-wrap:anywhere}
+ .reader-hero p{font-size:1.05rem}
+ .reader,.page-reader{padding:38px 19px 54px}
+ .reader p{font-size:1rem;line-height:1.85}
+ .reader h2{font-size:1.65rem}
+ .reader h3{font-size:1.08rem}
+ .reader-nav{flex-wrap:wrap}
+ .reader-nav .button{flex:1 1 130px}
+ .inside-cover{width:min(72%,245px)}
+ .publication-sheet{padding:24px 18px;box-shadow:inset 0 0 0 3px #fffdf8}
+ .site-footer{padding:30px 18px}
+ .legal-links{gap:8px 14px}
+}
+@media(max-width:360px){
+ .brand{font-size:.88rem}
+ .brand span{font-size:.52rem}
+ .menu-toggle{min-width:42px;padding:6px 9px}
+ .reader-nav .button{flex-basis:100%}
+}
+@media(hover:none){.chapter-card:hover,.button:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
