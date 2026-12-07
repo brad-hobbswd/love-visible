@@ -347,3 +347,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
   .page-reader .chapter-subhead{margin-top:2.2em;padding-left:12px;font-size:1.28rem}
   .page-reader .chapter-callout{margin:1.6em 0;padding:16px 17px;font-size:1.1rem;line-height:1.65}
 }
+
+/* Scripture citations: emphasize the reference only, never the verse explanation */
+.page-reader .scripture-reference{
+  color:#743238;
+  font-weight:800;
+  letter-spacing:.01em;
+}
